@@ -3,3 +3,5 @@
 # Bouwen
 # Integreren
 # Testen
+# Iteratief
+# Reflectie
