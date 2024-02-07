@@ -19,13 +19,24 @@ Ik heb eerst de opdracht doorgelezen _(analyseren)_ en daarna ben ik verder gega
 * Visitekaart _sprint 1_ toevoegen aan Node
 
 _Screenshots_
-
+<img width="251" alt="Scherm­afbeelding 2024-02-07 om 11 34 33" src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/63007f74-09fb-4fe4-8579-e57211340b38">
+<img width="1440" alt="Scherm­afbeelding 2024-02-07 om 11 34 21" src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/f855d5af-1743-4657-a453-e1de1bdb9e9e">
 
 ## Dinsdag 6 februari
+
+_Aantekeningen_
+
+![20240207_103839](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/590d3411-1cbf-4983-ad71-7d7180db7bff)
+![20240207_103814](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/af15280f-9652-4d30-be1b-011b9b32c121)
+
+Schetsen inspiratie
+
 
 
 
 ##  Woensdag 7 februari
+
+
 
 ## Donderdag 8 februari
 
