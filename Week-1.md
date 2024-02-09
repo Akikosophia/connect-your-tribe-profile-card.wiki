@@ -35,6 +35,13 @@ Schetsen inspiratie _(ontwerpen)_:
 ##  Woensdag 7 februari
 
 _Aantekeningen:_
+![20240207_111306](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/9af5031e-88e0-4f7e-a224-77a5ab02ec0b)
+![20240207_103839 1](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/bbb1ea0e-f091-4370-895d-72259a3ce0d9)
+![20240207_103833](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/7b9e8aae-d836-4832-85a9-53bdd384b578)
+![20240207_103823](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/fb456fbd-16c4-448c-b8ea-bc9893cb1284)
+
+
+
 
 Schetsen _(ontwerpen)_:
 ![20240209_104918](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/4f015b34-2549-44e8-8141-6ae5cf58bfee)
