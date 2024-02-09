@@ -29,15 +29,23 @@ _Aantekeningen_
 ![20240207_103839](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/590d3411-1cbf-4983-ad71-7d7180db7bff)
 ![20240207_103814](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/af15280f-9652-4d30-be1b-011b9b32c121)
 
-Schetsen inspiratie
-
+Schetsen inspiratie _(ontwerpen)_:
 
 
 ##  Woensdag 7 februari
 
+_Aantekeningen:_
+
+Schetsen _(ontwerpen)_:
+![20240209_104918](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/4f015b34-2549-44e8-8141-6ae5cf58bfee)
+![20240209_104843](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/2150d3b5-7e07-440b-8455-f330d6f68441)
+![20240209_104828](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/64b4f404-316d-4396-b6cf-e06d40ec4df1)
+![20240209_104805](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/67960b35-2cad-4b58-a993-9e715d0ae2e4)
 
 
 ## Donderdag 8 februari
+
+
 
 ##  Vrijdag 9 februari
 
