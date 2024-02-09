@@ -40,7 +40,162 @@ _Aantekeningen:_
 ![20240207_103833](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/7b9e8aae-d836-4832-85a9-53bdd384b578)
 ![20240207_103823](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/fb456fbd-16c4-448c-b8ea-bc9893cb1284)
 
+__Eerste visitekaart (bouwen)_:_
 
+HTML
+<main>
+  
+  <body>
+    
+   <article class="cardOne">
+
+  
+ <div class="animation">
+      <div class="animation-left"><span>Akiko</span></div>
+      <div class="animation-right"><span></span></div>
+
+    
+    </article>
+
+    </body>
+    </main>
+    
+    
+CSS:
+
+
+ h1 {
+  text-align: center;
+}
+
+span {
+   text-transform: uppercase;
+  font-size: 50px;
+}
+
+body {
+  display: flex;
+  margin: auto;
+  justify-content: center;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  
+}
+
+.cardOne {
+  width: 350px;
+  height: 400px;
+  color: pink;
+  background: black;
+/*      background:url(https://i.imgur.com/uNWSHGy.png); */
+  
+background:url (https://postimg.cc/cKLVrYxQ);
+  border: 1px solid pink;
+}
+
+.cardTwo {
+  width: 350px;
+  height: 400px;
+  color: pink;
+  background: grey;
+  border: 1px solid pink;
+}
+
+.animation:hover {
+ overflow: hidden;
+  transition: 1s;
+  display: flex;
+/*   gap: 250px; */
+  translate: +175% 0;
+
+}
+
+/* .animation-left:hover {
+  transition: 1s ease-in-out;
+	translate: +175% 0;
+}
+
+.animation-right:hover {
+  transition: 1s ease-in-out;
+	translate: -175% 0;
+}  */
+
+.circle {
+  width: 300px;
+  height: 300px;
+  background-color: pink;
+  border-radius: 50%;
+  margin-right: 10px;
+  margin-top: -5px;
+}
+
+.smallCircle{
+  width: 80px;
+  height: 80px;
+  background-color: pink;
+  border-radius: 50%;
+  margin-top: -5px;
+}
+/* 
+/* *, *::before, *::after {
+	box-sizing:border-box;
+}
+
+li {
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	flex-wrap:wrap;
+	gap:5%;
+}
+
+div {
+	width:40%;
+	aspect-ratio:1;
+	
+	display:grid;
+	place-items:center;
+	place-content:center;
+	border-radius:.5em;
+}
+
+div img {
+	width:80%;
+} */
+
+
+[aria-label="heen en weer"] {
+	// JOUW CODE HIER
+	// wat uit de li steelt verbergen (met overflow)
+	overflow: hidden;
+	
+}
+
+[aria-label="heen en weer"] div {
+	background-color:PeachPuff;
+	
+	// JOUW CODE HIER 
+	// in 0.1 seconde terug
+		transition: 1s;
+	
+}
+
+[aria-label="heen en weer"]:hover div {
+	// JOUW CODE HIER 
+	// in 0.1 seconde heen
+	// de div 175% naar links verplaatsen
+	
+		transition: 1s;
+	translate:-175% 0;
+} */
+
+Afbeelding: 
 
 Schetsen _(ontwerpen)_:
 ![20240209_104918](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/4f015b34-2549-44e8-8141-6ae5cf58bfee)
@@ -53,9 +208,6 @@ Schetsen _(ontwerpen)_:
 
 
 Bouwen final visitekaart:
-https://github.com/Akikosophia/connect-your-tribe-profile-card/blob/357dd8415b09d84ef25d4126a2472de77dce20b5/views/index.ejs#L1-L20
-
-<%- include('./partials/head') %>
 
 
 <body>
@@ -81,17 +233,10 @@ Momenteel volg ik de opleiding frontend design & development (HVA). </p>
 
       </article>
     </body>
-https://github.com/Akikosophia/connect-your-tribe-profile-card/blob/357dd8415b09d84ef25d4126a2472de77dce20b5/views/index.ejs#L1-L20
+
 
 CSS
-https://github.com/Akikosophia/connect-your-tribe-profile-card/blob/357dd8415b09d84ef25d4126a2472de77dce20b5/public/style.css#L1-L100
 
-/*  <style> */
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Roboto:ital,wght@0,100;0,500;1,300;1,400&display=swap');
-/* </style> */ 
-
-
-/* nieuw visitekaart */
 
 
 :root {
