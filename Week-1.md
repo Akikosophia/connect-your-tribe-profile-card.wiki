@@ -42,7 +42,6 @@ _Aantekeningen:_
 
 
 
-
 Schetsen _(ontwerpen)_:
 ![20240209_104918](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/4f015b34-2549-44e8-8141-6ae5cf58bfee)
 ![20240209_104843](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/2150d3b5-7e07-440b-8455-f330d6f68441)
@@ -51,6 +50,155 @@ Schetsen _(ontwerpen)_:
 
 
 ## Donderdag 8 februari
+
+
+Bouwen final visitekaart:
+https://github.com/Akikosophia/connect-your-tribe-profile-card/blob/357dd8415b09d84ef25d4126a2472de77dce20b5/views/index.ejs#L1-L20
+
+<%- include('./partials/head') %>
+
+
+<body>
+  <article>
+
+
+    <div class="card">
+      <img src="/public/assets/DSC03832.jpg" alt="backgroundimg-akiko"  style="width:100%">
+
+
+       <div class="card-body">
+
+
+        <h1 class="card-title"><%= data.name %> <%= data.surname %></h1>
+        <p class="card-info"> Hi, ik ben Akiko Schermer
+Momenteel volg ik de opleiding frontend design & development (HVA). </p> 
+
+
+   <a href="" class="card-btn">Follow</button></a>
+       </div>
+       </div>
+
+
+      </article>
+    </body>
+https://github.com/Akikosophia/connect-your-tribe-profile-card/blob/357dd8415b09d84ef25d4126a2472de77dce20b5/views/index.ejs#L1-L20
+
+CSS
+https://github.com/Akikosophia/connect-your-tribe-profile-card/blob/357dd8415b09d84ef25d4126a2472de77dce20b5/public/style.css#L1-L100
+
+/*  <style> */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Roboto:ital,wght@0,100;0,500;1,300;1,400&display=swap');
+/* </style> */ 
+
+
+/* nieuw visitekaart */
+
+
+:root {
+  --primarycolor: #EA9AB2;
+  --secondarycolor: white;
+  --text-color: white;
+}    
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+ } 
+
+
+body {
+  width: 100%;
+  height: 100vh;
+  background: var(--primarycolor);
+  font-family: 'roboto', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.card {
+  width: 320px;
+  height: 450px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 8px solid white;
+  position: relative;
+}
+
+
+.card:hover .card-body {
+    right: 0;
+}
+
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  border-radius: 15px;
+}
+
+
+.card-body {
+  width: 100%;
+  height: 100%;
+  top: 0;
+  right: -100%;
+  position: absolute;
+  background: rgba(88, 56, 79, 0.26);
+  backdrop-filter: blur(5px);
+  border-radius: 15px;
+  color: var(--text-color);
+  padding:  30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition:  2s;
+}
+
+
+.card-title {
+  text-transform: uppercase;
+  font-size: 30px;
+  font-weight:  300;
+}
+
+
+.card-sub-title {
+  text-transform: capitalize;
+  font-size: 30px;
+  font-weight:300;
+}
+
+
+.card-info {
+  font-size: 16px;
+  line-height:  25px;
+  margin: 40px 0;
+  font-weight:300;
+}
+
+
+.card-btn {
+  color: var(--text-color);
+  width: 120px;
+  background-color: var(--primarycolor);
+  padding:10px 20px;
+  border-radius: 5px;
+  text-transform: capitalize;
+  border: none;
+  outline: none;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+
+a {
+  text-decoration: none;
+}
 
 
 
