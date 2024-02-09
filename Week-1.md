@@ -33,7 +33,6 @@ Schetsen inspiratie
 
 
 
-
 ##  Woensdag 7 februari
 
 
@@ -41,3 +40,8 @@ Schetsen inspiratie
 ## Donderdag 8 februari
 
 ##  Vrijdag 9 februari
+
+_Integreren_ 
+
+Hier is de link naar mijn visitekaart
+https://fine-gold-beetle-fez.cyclic.app/
