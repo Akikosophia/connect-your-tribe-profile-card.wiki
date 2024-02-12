@@ -353,3 +353,39 @@ _Integreren_
 
 Hier is de link naar mijn visitekaart
 https://fine-gold-beetle-fez.cyclic.app/
+
+## Reflectie
+
+###  Dit zijn mijn tips en tops van mijn mid term
+
+Tops
+* Dat je Mobile First werkt en die omschakeling maakt.
+* Je inzicht bij de debriefing van Funda, dat je daar meer tijd in moet steken een volgende keer.
+* Dat je van jezelf weet dat je in kleine stapjes werkt, ondanks dat je valkuil is dat je iets meteen goed wilt kunnen.
+* Dat je de We <3 Webs al bijhoudt!
+
+Tips
+* Probeer beter grip te krijgen op wat je aan het doen bent. Verlies bijvoorbeeld die overkoepelende “fundamentele principes” niet uit het oog.
+* Neem wat meer de regie over wat je aan het doen bent.
+* 1.3 Focus je op de eindgebruiker, naast de opdrachtgever.
+* Vraag vaker om feedback.
+* Vraag om hulp als je bijvoorbeeld een conflict hebt met branches.
+* 5.1 Kijk eens naar Codrops voor design inspiratie.
+
+### Dit zijn mijn tips en tops van mijn end term
+
+Tops
+* Prima bezig, mooi op niveau.
+* Je weet goed waar je staat, en je hebt al door waar je verbeterpunten zitten (meer om hulp/feedback vragen).
+
+Tips
+* Volgend semester gaan we iets meer doen met JavaScript; vraag om hulp als het niet lukt.
+* Kom naar de JS challenges.
+* Vraag om extra uitleg als je feedback in Portflow niet snapt.
+* Ga je aanmelden voor mailinglists zoals [CSS Weekly](https://css-weekly.com/), of ga op zoek naar meer bronnen over toegankelijkheid.
+
+### Plan van aanpak
+
+Mijn plan is als ik vast loop of het niet begrijp dat ik dan om hulp moet vragen of dat nou via teams gaat of op school is dat maakt niet uit. 
+
+Verder zal ik ook meer moeten gaan lezen en ook de slide die in Teams zijn even doorlezen ook als ik weer thuis kom van school. 
