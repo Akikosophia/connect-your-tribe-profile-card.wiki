@@ -392,5 +392,9 @@ Ook als ik de opdracht heb gekregen moet ik ook even de tijd nemen om de opdrach
 
 Verder zal ik ook meer moeten gaan lezen over de stof die we nu krijgen. Als thuis kom van school ben ik van plan om dan nog even de slide van Teams door te nemen. En ook even de aantekeningen door te nemen van het college zodat ik hierdoor beter de stof kan begrijpen. 
 
-Voor inspiratie voor het web wil ik gaan kijken naar website zoals Codrops. Laatst had ik ook de website freefrontender.com gevonden daar kon ik ook al wat inspiratie op doen. 
+Laatst had ik ook de website freefrontender.com gevonden daar kon ik ook al wat inspiratie op doen. Voor inspiratie voor het web wil ik gaan kijken naar website zoals Codrops. 
+
+
+
+
 
