@@ -394,7 +394,7 @@ Verder zal ik ook meer moeten gaan lezen over de stof die we nu krijgen. Als thu
 
 Laatst had ik ook de website freefrontender.com gevonden daar kon ik ook al wat inspiratie op doen. Voor inspiratie voor het web wil ik gaan kijken naar website zoals Codrops. 
 
-
+Verder ben ik van de plan om te gaan kijken voor welke mailings lijst ik mij wil in gaan schrijven. 
 
 
 
