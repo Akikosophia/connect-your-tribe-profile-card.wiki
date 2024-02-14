@@ -354,47 +354,7 @@ _Integreren_
 Hier is de link naar mijn visitekaart
 https://fine-gold-beetle-fez.cyclic.app/
 
-## Reflectie
 
-###  Dit zijn mijn tips en tops van mijn mid term
-
-Tops
-* Dat je Mobile First werkt en die omschakeling maakt.
-* Je inzicht bij de debriefing van Funda, dat je daar meer tijd in moet steken een volgende keer.
-* Dat je van jezelf weet dat je in kleine stapjes werkt, ondanks dat je valkuil is dat je iets meteen goed wilt kunnen.
-* Dat je de We <3 Webs al bijhoudt!
-
-Tips
-* Probeer beter grip te krijgen op wat je aan het doen bent. Verlies bijvoorbeeld die overkoepelende “fundamentele principes” niet uit het oog.
-* Neem wat meer de regie over wat je aan het doen bent.
-* 1.3 Focus je op de eindgebruiker, naast de opdrachtgever.
-* Vraag vaker om feedback.
-* Vraag om hulp als je bijvoorbeeld een conflict hebt met branches.
-* 5.1 Kijk eens naar Codrops voor design inspiratie.
-
-### Dit zijn mijn tips en tops van mijn end term
-
-Tops
-* Prima bezig, mooi op niveau.
-* Je weet goed waar je staat, en je hebt al door waar je verbeterpunten zitten (meer om hulp/feedback vragen).
-
-Tips
-* Volgend semester gaan we iets meer doen met JavaScript; vraag om hulp als het niet lukt.
-* Kom naar de JS challenges.
-* Vraag om extra uitleg als je feedback in Portflow niet snapt.
-* Ga je aanmelden voor mailinglists zoals [CSS Weekly](https://css-weekly.com/), of ga op zoek naar meer bronnen over toegankelijkheid.
-
-### Plan van aanpak
-
-Mijn plan is als ik vast loop of het niet begrijp dat ik dan om hulp moet vragen of dat nou via teams gaat of op school is dat maakt niet uit. 
-
-Ook als ik de opdracht heb gekregen moet ik ook even de tijd nemen om de opdracht door te lezen. Omdat ik de neiging heb om meteen te gaan beginnen.
-
-Verder zal ik ook meer moeten gaan lezen over de stof die we nu krijgen. Als thuis kom van school ben ik van plan om dan nog even de slide van Teams door te nemen. En ook even de aantekeningen door te nemen van het college zodat ik hierdoor beter de stof kan begrijpen. 
-
-Laatst had ik ook de website freefrontender.com gevonden daar kon ik ook al wat inspiratie op doen. Voor inspiratie voor het web wil ik gaan kijken naar website zoals Codrops. 
-
-Verder ben ik van de plan om te gaan kijken voor welke mailings lijst ik mij wil in gaan schrijven. 
 
 
 
