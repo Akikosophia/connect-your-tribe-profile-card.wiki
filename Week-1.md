@@ -2,11 +2,11 @@
 
 We hebben eerst een college gehad hier zijn wat aantekeningen die ik heb gemaakt:
 
-_Aantekeningen_
-<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/b93d2916-1022-4379-ae3a-2ddd4ece5f32">
-<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/af166611-12eb-42bd-b55a-e2aba45632ea">
-![20240207_103745](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/9fc446be-f9cc-4c9c-868e-b0e07fb74476)
-![20240207_103729 1](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/3e0b743f-a4ed-4e0a-a25a-33b4a327a276)
+* _Aantekeningen_
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/b93d2916-1022-4379-ae3a-2ddd4ece5f32" width="400" height="400">
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/af166611-12eb-42bd-b55a-e2aba45632ea" width="400" height="400">
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/9fc446be-f9cc-4c9c-868e-b0e07fb74476" width="400" height="400">
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/3e0b743f-a4ed-4e0a-a25a-33b4a327a276" width="400" height="400">
 
 De opdracht is om een visitekaartje maken in Node. In _sprint 1_ hebben wij al eerder een visitekaart gemaakt en dit gaan we nu weer hergebruiken.
 
