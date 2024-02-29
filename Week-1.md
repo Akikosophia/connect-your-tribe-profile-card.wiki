@@ -3,46 +3,48 @@
 We hebben eerst een college gehad hier zijn wat aantekeningen die ik heb gemaakt:
 
 * _Aantekeningen_
-<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/b93d2916-1022-4379-ae3a-2ddd4ece5f32" width="400" height="400">
-<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/af166611-12eb-42bd-b55a-e2aba45632ea" width="400" height="400">
-<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/9fc446be-f9cc-4c9c-868e-b0e07fb74476" width="400" height="400">
-<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/3e0b743f-a4ed-4e0a-a25a-33b4a327a276" width="400" height="400">
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/b93d2916-1022-4379-ae3a-2ddd4ece5f32" width="300" height="300">
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/af166611-12eb-42bd-b55a-e2aba45632ea" width="300" height="300">
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/9fc446be-f9cc-4c9c-868e-b0e07fb74476" width="300" height="300">
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/3e0b743f-a4ed-4e0a-a25a-33b4a327a276" width="300" height="300">
 
 De opdracht is om een visitekaartje maken in Node. In _sprint 1_ hebben wij al eerder een visitekaart gemaakt en dit gaan we nu weer hergebruiken.
 
 De data voor het visitekaartje staat in een database die te bereiken is via de API op [whois.fdnd.nl](https://whois.fdnd.nl/). 
 
-Ik heb eerst de opdracht doorgelezen _(analyseren)_ en daarna ben ik verder gegaan met het _bouwen_ hier heb ik de stappen gevolgd die in de opdracht zijn aangegeven. 
+### Analyseren
+Ik heb eerst de opdracht doorgelezen en daarna ben ik verder gegaan met het _bouwen_ hier heb ik de stappen gevolgd die in de opdracht zijn aangegeven. 
 
 * Zoek id, vul gegevens aan in het admin formulier [whois.fdnd.nl](https://whois.fdnd.nl/). 
 * Installeren van Node JS.
 * Visitekaart _sprint 1_ toevoegen aan Node
 
 _Screenshots_
-<img width="251" alt="Scherm­afbeelding 2024-02-07 om 11 34 33" src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/63007f74-09fb-4fe4-8579-e57211340b38">
-<img width="1440" alt="Scherm­afbeelding 2024-02-07 om 11 34 21" src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/f855d5af-1743-4657-a453-e1de1bdb9e9e">
+<img width="150" alt="Scherm­afbeelding 2024-02-07 om 11 34 33" src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/63007f74-09fb-4fe4-8579-e57211340b38">
+<img width="800" alt="Scherm­afbeelding 2024-02-07 om 11 34 21" src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/f855d5af-1743-4657-a453-e1de1bdb9e9e">
 
 ## Dinsdag 6 februari
 
-_Aantekeningen_
+### Aantekeningen
 
-![20240207_103839](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/590d3411-1cbf-4983-ad71-7d7180db7bff)
-![20240207_103814](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/af15280f-9652-4d30-be1b-011b9b32c121)
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/590d3411-1cbf-4983-ad71-7d7180db7bff" width="300" height="300">
 
-Schetsen inspiratie _(ontwerpen)_:
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/af15280f-9652-4d30-be1b-011b9b32c121" width="300" height="300">
 
+Ontwerpen: Schetsen & Inspiratie
 
 ##  Woensdag 7 februari
 
-_Aantekeningen:_
+### Aantekeningen:
 ![20240207_111306](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/9af5031e-88e0-4f7e-a224-77a5ab02ec0b)
 ![20240207_103839 1](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/bbb1ea0e-f091-4370-895d-72259a3ce0d9)
 ![20240207_103833](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/7b9e8aae-d836-4832-85a9-53bdd384b578)
 ![20240207_103823](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/fb456fbd-16c4-448c-b8ea-bc9893cb1284)
 
-__Eerste visitekaart (bouwen)_:_
+### Eerste visitekaart
 
-HTML
+### Bouwen: HTML
+
 <main>
   
   <body>
@@ -60,8 +62,8 @@ HTML
     </body>
     </main>
     
-    
-CSS:
+ 
+### Bouwen: CSS
 
 
  h1 {
@@ -93,9 +95,7 @@ article {
   height: 400px;
   color: pink;
   background: black;
-/*      background:url(https://i.imgur.com/uNWSHGy.png); */
-  
-background:url (https://postimg.cc/cKLVrYxQ);
+  background:url (https://postimg.cc/cKLVrYxQ);
   border: 1px solid pink;
 }
 
@@ -142,7 +142,7 @@ background:url (https://postimg.cc/cKLVrYxQ);
   border-radius: 50%;
   margin-top: -5px;
 }
-/* 
+
 /* *, *::before, *::after {
 	box-sizing:border-box;
 }
@@ -158,7 +158,6 @@ li {
 div {
 	width:40%;
 	aspect-ratio:1;
-	
 	display:grid;
 	place-items:center;
 	place-content:center;
@@ -174,12 +173,10 @@ div img {
 	// JOUW CODE HIER
 	// wat uit de li steelt verbergen (met overflow)
 	overflow: hidden;
-	
 }
 
 [aria-label="heen en weer"] div {
 	background-color:PeachPuff;
-	
 	// JOUW CODE HIER 
 	// in 0.1 seconde terug
 		transition: 1s;
@@ -195,17 +192,18 @@ div img {
 	translate:-175% 0;
 } */
 
-Afbeelding: 
 
-Schetsen _(ontwerpen)_:
-![20240209_104918](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/4f015b34-2549-44e8-8141-6ae5cf58bfee)
-![20240209_104843](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/2150d3b5-7e07-440b-8455-f330d6f68441)
-![20240209_104828](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/64b4f404-316d-4396-b6cf-e06d40ec4df1)
-![20240209_104805](https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/67960b35-2cad-4b58-a993-9e715d0ae2e4)
+Ontwerpen: Schetsen
 
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/4f015b34-2549-44e8-8141-6ae5cf58bfee" width="300" height="300">
+
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/2150d3b5-7e07-440b-8455-f330d6f68441" width="300" height="300">
+
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/64b4f404-316d-4396-b6cf-e06d40ec4df1" width="300" height="300">
+
+<img src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/67960b35-2cad-4b58-a993-9e715d0ae2e4" width="300" height="300">
 
 ## Donderdag 8 februari
-
 
 Bouwen final visitekaart:
 
@@ -349,11 +347,13 @@ a {
 
 ##  Vrijdag 9 februari
 
-_Integreren_ 
+### Integreren
 
 Hier is de link naar mijn visitekaart
 https://fine-gold-beetle-fez.cyclic.app/
 
+<img width="838" alt="Scherm­afbeelding 2024-02-29 om 23 09 51" src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/6a26f408-749f-46dc-b52a-8b82f2b4fac2">
+<img width="831" alt="Scherm­afbeelding 2024-02-29 om 23 09 46" src="https://github.com/Akikosophia/connect-your-tribe-profile-card/assets/144008863/bb33e135-2469-4826-a72a-1d6f30e0583e">
 
 
 
